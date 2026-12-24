@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Translate
+Comment=Translate text and pictures, without sending them anywhere
+Exec=splash-translate %F
+Icon=com.splashos.Translate
+Terminal=false
+Categories=GTK;Utility;Office;Dictionary;
+MimeType=image/png;image/jpeg;
+Keywords=translation;translator;language;dictionary;foreign;vertalen;ocr;
+StartupNotify=true

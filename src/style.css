@@ -1,0 +1,5 @@
+.pane { border-radius: 18px; background: @card_bg_color; box-shadow: 0 0 0 1px alpha(black, .04), 0 1px 3px alpha(black, .08); }
+.pane textview, .pane textview text { background: none; font-size: 1.25em; }
+.pane .hint { font-size: 1.25em; opacity: .45; }
+.pane .foot { padding: 6px 8px 8px 16px; }
+.drop-here { outline: 3px solid @accent_bg_color; outline-offset: -3px; border-radius: 18px; }
